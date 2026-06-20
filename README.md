@@ -8,3 +8,7 @@ Related repositories:
 * https://github.com/piecioshka/pap-lab-3
 * https://github.com/piecioshka/pap-lab-5
 * https://github.com/piecioshka/pap-lab-7
+
+## License
+
+[The MIT License](http://piecioshka.mit-license.org) @ 2026
